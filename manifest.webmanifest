@@ -1,11 +1,11 @@
 {
-  "name": "모아 · 공동 가계부",
-  "short_name": "모아",
+  "name": "다람이 가계부",
+  "short_name": "다람이",
   "id": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f5fa",
-  "theme_color": "#7854db",
+  "background_color": "#fbf6ef",
+  "theme_color": "#fbf6ef",
   "lang": "ko",
   "icons": [
     {
@@ -23,6 +23,11 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
     }
   ]
 }
